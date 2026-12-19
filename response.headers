@@ -1,0 +1,6 @@
+HTTP/2 200
+Content-Type: text/html
+Set-Cookie: sid=demo-fake-session; Secure; SameSite=Lax
+Set-Cookie: theme=dark; Path=/; Expires=Wed, 09 Jun 2027 10:18:14 GMT
+Set-Cookie: banner=demo-fake-banner; SameSite=None
+
